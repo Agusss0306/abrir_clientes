@@ -1,0 +1,22 @@
+# entorno virtual
+.venv/
+
+# python
+__pycache__/
+*.pyc
+
+# mac
+.DS_Store
+
+# excel temporales
+~$*
+
+# reportes
+*.pdf
+*.png
+
+# vscode
+.vscode/
+
+# jupyter
+.ipynb_checkpoints/
